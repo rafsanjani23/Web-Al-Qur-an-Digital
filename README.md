@@ -36,7 +36,7 @@ Aplikasi terdiri dari dua halaman utama:
 - **CSS3** (styling dasar)
 - **JavaScript murni (Vanilla JS)**
 - **Fetch API** untuk mengambil data Al-Qur'an
-- **API Al-Qur'an**: `https://api.quran.sutanlab.id` (atau versi mirror terbaru)
+- **API Al-Qur'an**: `https://api.quran.sutanlab.id`
 
 ---
 
